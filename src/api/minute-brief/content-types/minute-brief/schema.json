@@ -1,0 +1,38 @@
+{
+  "kind": "collectionType",
+  "collectionName": "minute_briefs",
+  "info": {
+    "singularName": "minute-brief",
+    "pluralName": "minute-briefs",
+    "displayName": "Minute Brief"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "city": {
+      "type": "string",
+      "default": "Delhi",
+      "required": true
+    },
+    "language": {
+      "type": "enumeration",
+      "enum": [
+        "en",
+        "hi"
+      ]
+    },
+    "summary": {
+      "type": "richtext",
+      "required": true
+    },
+    "date": {
+      "type": "date"
+    }
+  }
+}

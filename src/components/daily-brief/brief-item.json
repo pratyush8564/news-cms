@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_daily_brief_brief_items",
+  "info": {
+    "displayName": "brief-item"
+  },
+  "options": {},
+  "attributes": {
+    "articles": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::article.article"
+    },
+    "order": {
+      "type": "integer"
+    },
+    "ai_summary_en": {
+      "type": "string"
+    },
+    "ai_summary_hi": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

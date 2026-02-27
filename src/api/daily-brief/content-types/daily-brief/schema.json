@@ -1,0 +1,29 @@
+{
+  "kind": "collectionType",
+  "collectionName": "daily_briefs",
+  "info": {
+    "singularName": "daily-brief",
+    "pluralName": "daily-briefs",
+    "displayName": "Daily Brief"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "date": {
+      "type": "datetime"
+    },
+    "city": {
+      "type": "string"
+    },
+    "language_ready": {
+      "type": "boolean"
+    },
+    "items": {
+      "type": "component",
+      "component": "shared.daily-brief-brief-item",
+      "repeatable": true
+    }
+  }
+}
